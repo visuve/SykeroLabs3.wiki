@@ -1,5 +1,3 @@
-- https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#gpio-and-the-40-pin-header
-
 | Usage                 | Capability    | Name     | Pin | Pin | Name     | Capability     | Usage                   |
 |-----------------------|---------------|:--------:|:---:|:---:|:--------:|----------------|-------------------------|
 | None                  |               | +3.3v    | 1   | 2   | +5v      |                | Fan Tachometer +5v      |
@@ -22,3 +20,5 @@
 | Fan 1 Toggle          | PWM1 / PCM FS | GPIO 19  | 35  | 36  | GPIO 16  |                | Irrigation Pump 2       |
 | Relay 8 (unused)      |               | GPIO 26  | 37  | 38  | GPIO 20  | PCM DIN        | Fan 2 Toggle            |
 | Fan Tachometer Ground |               | Ground   | 39  | 40  | GPIO 21  | PCM DOUT       | Relay 7 (unused)        |
+
+- See https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#gpio-and-the-40-pin-header for more details
