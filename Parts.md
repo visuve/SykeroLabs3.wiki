@@ -1,0 +1,11 @@
+- [Raspberry Pi 5](https://www.raspberrypi.com/products/raspberry-pi-5/)
+- [Waveshare RPi Relay Board (B)](https://www.waveshare.com/rpi-relay-board-b.htm)
+- 2x [Noctua NF-A20 PWM](https://noctua.at/en/nf-a20-pwm) fans
+	- 2x 10k ohm resistors (for RPM inputs)
+- [Iduino SE029](https://www.openplatform.cc/index.php/home/index/details/apiid/188) temperature sensor
+- 2x [AD20P-1230E](https://botland.store/pumps/14873-electric-liquid-pump-ad20p-1230e-12v-240lh-5904422342739.html) 12v liquid pumps
+- 2x [MOD-09452](https://botland.store/valves/9452-solenoid-valve-12v-002-08mpa-5904422313371.html) 12v solenoid valves
+- [Biltema Solar Panel Controller](https://www.biltema.fi/en-fi/car---mc/electrical-system/solar-panels/solar-panel-controller-pwm-20-a-2000045548) 20A
+- SolarXon ~50W solar panel 
+- An old car battery
+- A heap of wires of different sizes
