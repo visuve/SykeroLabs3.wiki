@@ -1,4 +1,4 @@
-- I do not want to convolute the code with a lot of URLs/comments so here are some good quality links:
+- I do not want to convolute the code with a lot of URLs/comments so here are some good quality references:
 	- https://github.com/torvalds/linux/blob/master/tools/gpio
 	- https://man7.org/linux/man-pages/index.html
 	- https://pubs.opengroup.org/onlinepubs/9699919799.2018edition/
