@@ -9,3 +9,5 @@
 - SolarXon ~50W solar panel 
 - An old car battery
 - A heap of wires of different sizes
+
+See [technical illustrations](../Technical-illustrations/) and [pins](../Pins/) for more details how things are wired up
