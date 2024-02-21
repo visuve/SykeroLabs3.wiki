@@ -1,0 +1,8 @@
+- I do not want to convolute the code with a lot of URLs/comments so here are some good quality links:
+	- https://github.com/torvalds/linux/blob/master/tools/gpio
+	- https://man7.org/linux/man-pages/index.html
+	- https://pubs.opengroup.org/onlinepubs/9699919799.2018edition/
+	- https://en.cppreference.com
+	- https://cmake.org/cmake/help/latest/index.html
+	- https://www.raspberrypi.com/documentation/
+	- https://www.waveshare.com/wiki/Raspberry_Pi_Tutorial_Series:_1-Wire_DS18B20_Sensor
