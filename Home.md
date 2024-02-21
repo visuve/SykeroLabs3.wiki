@@ -1,6 +1,6 @@
 # SykeroLabs3 wiki
 
-- The purpose of this wiki is to document the seemingly soulless C++ source code spring in to life
+- The purpose of this wiki is to document how the seemingly soulless C++ source code springs in to life
 
 ![IMG_20230723_180916](https://github.com/visuve/SykeroLabs3/assets/1839996/95fb3f1f-0b82-47a8-815d-eea1f091282b)
 
