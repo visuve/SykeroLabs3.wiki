@@ -14,8 +14,8 @@
 | None                  | SPI CLK       | GPIO 11  | 23  | 24  | GPIO 8   | SPI CE0        | None                    |
 | None                  |               | Ground   | 25  | 26  | GPIO 7   | SPI CE1        | None                    |
 | None                  | I2C ID EEPROM | GPIO 0   | 27  | 28  | Reserved | I2C ID EEPROM  | None                    |
-| Reservoir Valve 1     |               | GPIO 5   | 29  | 30  | Ground   |                | None                    |
-| Reservoir Valve 2     |               | GPIO 6   | 31  | 32  | GPIO 12  | PWM0           | Fan 1 & 2 PWM           |
+| Water Level Sensor 1  |               | GPIO 5   | 29  | 30  | Ground   |                | None                    |
+| Water Level Sensor 2  |               | GPIO 6   | 31  | 32  | GPIO 12  | PWM0           | Fan 1 & 2 PWM Signal    |
 | Irrigation Pump 1     | PWM1          | GPIO 13  | 33  | 34  | Ground   |                | None                    |
 | Fan 1 Toggle          | PWM1 / PCM FS | GPIO 19  | 35  | 36  | GPIO 16  |                | Irrigation Pump 2       |
 | Relay 8 (unused)      |               | GPIO 26  | 37  | 38  | GPIO 20  | PCM DIN        | Fan 2 Toggle            |
