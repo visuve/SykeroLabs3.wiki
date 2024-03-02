@@ -1,7 +1,7 @@
 ## Basics
 
 - In order to make the PWM and 1-Wire to work ``/boot/firmware/config.txt`` needs to be stabbed.
-	- Find the line ``dtoverlay=something something`` and add the following lines below:
+	- Add the following lines to it:
 		- ``dtoverlay=pwm,pin=12,func=4``
 		- ``dtoverlay=w1-gpio,gpiopin=4``
 		- Note the [pin configuration](https://github.com/visuve/SykeroLabs3/wiki/Pin-configuration) and [config.txt](#full-bootfirmwareconfigtxt) below
