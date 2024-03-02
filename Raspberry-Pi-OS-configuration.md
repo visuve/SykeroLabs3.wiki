@@ -24,6 +24,10 @@
 		- Also note the ``dtoverlay=disable-bt`` below
 	- [ModemManager](https://www.freedesktop.org/wiki/Software/ModemManager/)
 		- ``sudo systemctl disable ModemManager.service``
+4. Manually set the power supply size
+	- Run ``sudo rpi-eeprom-config --edit`` and add ``PSU_MAX_CURRENT=3000``
+		- See Raspberry Pi documentation on [bootloader configuration](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#raspberry-pi-bootloader-configuration) and [PSUs](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#power-supply) for more details
+	- This does not necessarily affect the power consumption if your PSU was small enough in the first place 
 
 ## Full ``/boot/firmware/config.txt``
 
