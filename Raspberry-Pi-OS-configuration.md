@@ -9,6 +9,9 @@
 
 ## Power optimization
 
+- I found the Raspberry Pi 5 to consume too much power
+	- With these optimizations I managed to reduce the consumption by about half a watt
+
 1. Underclocking the Raspberry seems to yield best results
 	- See [config.txt](#full-bootfirmwareconfigtxt) below
 	- Note that reducing the clocks below ``arm_freq_min`` (i.e. 1500) or ``gpu_freq_min`` (i.e. 500) seems to have no effect, which is also noted in the [official documentation](https://www.raspberrypi.com/documentation/computers/config_txt.html#overclocking)
