@@ -64,4 +64,6 @@ dtparam=pwr_led_trigger=none
 dtparam=act_led_trigger=none
 dtparam=pwr_led_activelow=off
 dtparam=act_led_activelow=off
+
+usb_max_current_enable=0
 ```
