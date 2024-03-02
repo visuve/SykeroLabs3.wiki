@@ -22,7 +22,7 @@
 ## Full ``/boot/firmware/config.txt``
 
 ```ini
-# I do not care about monitors;
+# I do not care about monitors or audio;
 # this is a headless setup
 
 auto_initramfs=1
