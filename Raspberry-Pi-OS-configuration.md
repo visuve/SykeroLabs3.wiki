@@ -9,10 +9,13 @@
 
 ## Power optimization
 
-- Underclocking the Raspberry seems to yield best results
+1. Underclocking the Raspberry seems to yield best results
 	- See [config.txt](#full-bootfirmwareconfigtxt) below
 	- Note that reducing the clocks below ``arm_freq_min`` (i.e. 1500) or ``gpu_freq_min`` (i.e. 500) seems to have no effect, which is also noted in the [official documentation](https://www.raspberrypi.com/documentation/computers/config_txt.html#overclocking)
-- You can disable services which are not used by this project:
+2. Disable the onboard leds
+	- See [config.txt](#full-bootfirmwareconfigtxt) below
+	- Note that this works somewhat poorly with the current kernel and will turn the power led just red...
+3. You can disable services which are not used by this project:
 	- Bluetooth
 		- ``sudo systemctl disable bluetooth.service``
 		- Also note the ``dtoverlay=disable-bt`` below
