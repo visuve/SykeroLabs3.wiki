@@ -21,9 +21,10 @@
 
 ## Full ``/boot/firmware/config.txt``
 
-```
+```ini
 # I do not care about monitors;
 # this is a headless setup
+
 auto_initramfs=1
 camera_auto_detect=0
 display_auto_detect=0
@@ -36,16 +37,19 @@ enable_tvout=0
 arm_64bit=1
 
 # Underclock
+
 arm_boost=0
 arm_freq=1500
 gpu_freq=500
 
 # Configure PWM & 1-Wire
+
 dtoverlay=pwm,pin=12,func=4
 dtoverlay=w1-gpio,gpiopin=4
 dtoverlay=disable-bt
 
 # Disable leds
+
 dtparam=pwr_led_trigger=none
 dtparam=act_led_trigger=none
 dtparam=pwr_led_activelow=off
