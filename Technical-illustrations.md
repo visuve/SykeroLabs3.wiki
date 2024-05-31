@@ -1,4 +1,4 @@
-## Overall System
+## Overall system description
 
 The image and the list below describe how Nutrient Film Technique (NFT) is applied in Sykerolabs3. At point three the custom made stuff begins.
 
