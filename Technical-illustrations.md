@@ -27,7 +27,7 @@ The image and the list below describe how Nutrient Film Technique (NFT) is appli
     - Yes, I know a true NFT should run all the time...
 7. The brains
     - The relay board with Raspberry Pi attached
-    - This controls the automation, records temperature etc.
+    - This controls the automation, records temperature, fan speed etc. See the code for more details
 8. The fans
     - These are controlled stepless with PWM and turned off with a relay when not needed
 
