@@ -4,7 +4,7 @@ The image and the list below describe how Nutrient Film Technique (NFT) is appli
 
 <div align="center">
 <img alt="Techinal Illustation" src="https://github.com/visuve/SykeroLabs3/assets/1839996/6cfe7ec5-5377-410d-96bc-af11d99b40fc">
-<b><i>A simplified illustation</i></b>
+<b><i>Mad MSPaint skillz: A simplified illustation</i></b>
 </div>
 
 1. NFT tank 
