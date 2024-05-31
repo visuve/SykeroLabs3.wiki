@@ -1,17 +1,32 @@
 ## Overall System
 
-The image and the list below describe how Nutrient Film Technique (NFT) is applied in Sykerolabs3.
+The image and the list below describe how Nutrient Film Technique (NFT) is applied in Sykerolabs3. At point three the custom made stuff begins.
 
 <div align="center">
-<img alt="Techinal Illustation" src="https://github.com/visuve/SykeroLabs3/assets/1839996/c50bc704-c1c5-454d-bbce-8213e8bb0ee0">
+<img alt="Techinal Illustation" src="https://github.com/visuve/SykeroLabs3/assets/1839996/6cfe7ec5-5377-410d-96bc-af11d99b40fc">
 <b><i>A simplified illustation</i></b>
 </div>
 
 1. NFT tank 
     - The make and model is [Nutriculture GT424](https://www.globalairsupplies.co.uk/product/gt-systems/)
-    - It holds about 45 liters of nutrient water. 
-    - The upper tray for the plants is at a slight angle so that the nutrient can flow back to the reservoir below.
-    - NOTE: These have been purchased something like 10 years ago so the manufacturer has changed. 
+    - It holds about 45 liters of nutrient water
+    - The upper tray for the plants is at a slight angle so that the nutrient can flow back to the reservoir below
+    - NOTE: These have been purchased something like 10 years ago so the manufacturer has changed.
 2. Rain water reservoir
     - The make and model is [Orthex SmartStore Collect](https://www.orthexgroup.fi/lajitteluratkaisut/922-smartstore-collect-76-l-7332462090477.html)
-    - Holds about 76 liters of rain water.
+    - Holds about 76 liters of rain water mixed with nutrients
+        - The EC is kept around 2.2 during fruiting phase
+3. Terminal block
+    - This connects the pump, water level sensor and solenoid valve
+4. Water level sensor
+    - This is based on buoyancy: when the sensor is not floating the water level is detected as low
+5. Solenoid valve
+    - When the water level is detected low, the valve opens and the water can flow from the rain water reservoir thanks to gravity
+6. Nutrient pump
+    - This runs every 20 minutes to water the plants on the tray
+    - Yes, I know a true NFT should run all the time...
+7. The brains
+    - The relay board with Raspberry Pi attached
+    - This controls the automation, records temperature etc.
+8. The fans
+    - These are controlled stepless with PWM and turned off with a relay when not needed
