@@ -1,0 +1,4 @@
+- Use Bosch BME680 sensor to collect more environment data
+- Measure the EC of the nutrient solution and send email when it is too low
+    - For automated pH measurement I have given up, since pH probes tend to wear out quite fast
+        - ph is usually not an issue when rain water becomes available and the plants grow to a decent mass
