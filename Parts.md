@@ -1,4 +1,5 @@
 - [Raspberry Pi Zero 2 W](https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/) or [Raspberry Pi 5](https://www.raspberrypi.com/products/raspberry-pi-5/)
+- 2x [Nutriculture NFT GT 424](https://www.globalairsupplies.co.uk/product/gt-systems/)
 - [Waveshare RPi Relay Board (B)](https://www.waveshare.com/rpi-relay-board-b.htm)
 - 2x [Noctua NF-A20 PWM](https://noctua.at/en/nf-a20-pwm) fans
 	- 2x 10k ohm resistors (for RPM inputs)
