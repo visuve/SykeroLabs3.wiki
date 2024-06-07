@@ -4,7 +4,7 @@
 	- Add the following lines to it:
 		- ``dtoverlay=pwm,pin=12,func=4``
 		- For Bosch BME680 ``dtoverlay=i2c-sensor,bme680,addr=0x77``
-                - (Not in use in this project anymore) For Dallas DS18B20 ``dtoverlay=w1-gpio,gpiopin=4``
+			- For Dallas DS18B20 ``dtoverlay=w1-gpio,gpiopin=4`` (Not in use in this project anymore)
 		- Note the [pin configuration](https://github.com/visuve/SykeroLabs3/wiki/Pin-configuration) and [config.txt](#full-bootfirmwareconfigtxt) below
 	- See https://github.com/dotnet/iot/blob/main/Documentation/raspi-pwm.md and https://www.waveshare.com/wiki/Raspberry_Pi_Tutorial_Series:_1-Wire_DS18B20_Sensor for more details.
 
