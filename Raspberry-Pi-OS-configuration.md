@@ -8,6 +8,16 @@
 		- Note the [pin configuration](https://github.com/visuve/SykeroLabs3/wiki/Pin-configuration) and [config.txt](#full-bootfirmwareconfigtxt) below
 	- See https://github.com/dotnet/iot/blob/main/Documentation/raspi-pwm.md and https://www.waveshare.com/wiki/Raspberry_Pi_Tutorial_Series:_1-Wire_DS18B20_Sensor for more details.
 
+## Access
+
+- To allow SykeroLabs to control PWM, create/edit ``/etc/udev/rules.d/99-com.rules`` and add:
+```text
+SUBSYSTEM=="pwm*", PROGRAM="/bin/sh -c '\
+        chown -R root:gpio /sys/class/pwm && chmod -R 770 /sys/class/pwm;\
+        chown -R root:gpio /sys/devices/platform/soc/*.pwm/pwm/pwmchip* && chmod -R 770 /sys/devices/platform/soc/*.pwm/pwm/pwmchip*\
+'"
+```
+
 ## Power optimization
 
 - I found the Raspberry Pi 5 to consume too much power
