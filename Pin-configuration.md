@@ -1,10 +1,10 @@
 | Usage                 | Capability    | Name     | Pin | Pin | Name     | Capability     | Usage                   |
 |-------------------------|---------------|:--------:|:---:|:---:|:--------:|----------------|-------------------------|
-| None                    |               | +3.3v    | 1   | 2   | +5v      |                | Fan Tachometer +5v      |
-| None                    | I2C SDA       | GPIO 2   | 3   | 4   | +5v      |                | Temperature +5v         |
-| None                    | I2C SCL       | GPIO 3   | 5   | 6   | Ground   |                | Temperature Ground      |
-| Temperature Signal      |               | GPIO 4   | 7   | 8   | GPIO 14  | UART TX        | None                    |
-| None                    |               | Ground   | 9   | 10  | GPIO 15  | UART RX        | None                    |
+| BME680 +3.3v            |               | +3.3v    | 1   | 2   | +5v      |                | Fan Tachometer +5v      |
+| BME680 SDA              | I2C SDA       | GPIO 2   | 3   | 4   | +5v      |                | None                    |
+| BME680 SCL              | I2C SCL       | GPIO 3   | 5   | 6   | Ground   |                | None                    |
+| None                    |               | GPIO 4   | 7   | 8   | GPIO 14  | UART TX        | None                    |
+| BME680 Ground           |               | Ground   | 9   | 10  | GPIO 15  | UART RX        | None                    |
 | None                    |               | GPIO 17  | 11  | 12  | GPIO 18  | PCM CLK / PWM0 | None                    |
 | None                    |               | GPIO 27  | 13  | 14  | Ground   |                | None                    |
 | Fan 1 Tachometer Signal |               | GPIO 22  | 15  | 16  | GPIO 23  |                | Fan 2 Tachometer Signal |
