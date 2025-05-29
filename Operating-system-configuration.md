@@ -70,6 +70,11 @@ dtoverlay=pwm,pin=12,func=4
 dtoverlay=i2c-sensor,bme680,addr=0x77
 dtoverlay=disable-bt
 
+# Configure ADC for TDS/EC sensors
+dtoverlay=ads1115,addr=0x48
+dtparam=cha_enable
+dtparam=chb_enable
+
 # Disable leds
 
 dtparam=pwr_led_trigger=none
