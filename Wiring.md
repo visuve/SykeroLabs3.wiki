@@ -1,0 +1,3 @@
+- 12v = Red & Black
+- 5v = Brown & Grey
+- 3.3v = Light Blue & White
