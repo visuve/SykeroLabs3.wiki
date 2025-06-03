@@ -30,5 +30,8 @@ The image and the list below describe how Nutrient Film Technique (NFT) is appli
     - This controls the automation, records temperature, fan speed etc. See the code for more details
 8. The fans
     - These are controlled stepless with PWM and turned off with a relay when not needed
+9. TDS / EC sensors (currently missing from the picture)
+    - These measure how much nutrients are dissolved in the water
+    - For now, there is no mechanism to automatically add/drop/flow nutrients into the water
 
 NOTE: there are two NFT pools so there are two sensors, valves, pumps and terminal blocks.
