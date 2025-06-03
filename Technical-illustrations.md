@@ -3,8 +3,9 @@
 The image and the list below describe how Nutrient Film Technique (NFT) is applied in Sykerolabs3. At point three the custom made stuff begins.
 
 <div align="center">
-<img alt="Techinal Illustation" src="https://github.com/visuve/SykeroLabs3/assets/1839996/6cfe7ec5-5377-410d-96bc-af11d99b40fc">
+<img alt="Techinal Illustation" src="https://github.com/user-attachments/assets/a0b8fdfa-c0dc-4340-8a93-334e318429e7">
 <b><i>Mad MSPaint skillz: A simplified illustation</i></b>
+
 </div>
 
 1. NFT tank 
@@ -30,7 +31,7 @@ The image and the list below describe how Nutrient Film Technique (NFT) is appli
     - This controls the automation, records temperature, fan speed etc. See the code for more details
 8. The fans
     - These are controlled stepless with PWM and turned off with a relay when not needed
-9. TDS / EC sensors (currently missing from the picture)
+9. TDS / EC sensors
     - These measure how much nutrients are dissolved in the water
     - For now, there is no mechanism to automatically add/drop/flow nutrients into the water
 
