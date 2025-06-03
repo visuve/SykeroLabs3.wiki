@@ -18,7 +18,7 @@ The image and the list below describe how Nutrient Film Technique (NFT) is appli
     - Holds about 76 liters of rain water mixed with nutrients
         - The EC is kept around 2.2 during fruiting phase
 3. Terminal block
-    - This connects the brains, pumps, water level sensors and solenoid valves
+    - This connects the brains, pumps, water level sensors, solenoid valves and TDS / EC sensors
 4. Water level sensor
     - This is based on buoyancy: when the sensor is not floating the water level is detected as low
 5. Solenoid valve
