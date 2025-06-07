@@ -73,7 +73,9 @@ dtoverlay=disable-bt
 # Configure ADC for TDS/EC sensors
 dtoverlay=ads1115,addr=0x48
 dtparam=cha_enable
+dtparam=cha_datarate=0
 dtparam=chb_enable
+dtparam=chb_datarate=0
 
 # Disable leds
 
