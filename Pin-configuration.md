@@ -17,8 +17,8 @@
 | Water Level Sensor 1    |               | GPIO 5   | 29  | 30  | Ground   |                | None                    |
 | Water Level Sensor 2    |               | GPIO 6   | 31  | 32  | GPIO 12  | PWM0           | Fan 1 & 2 PWM Signal    |
 | Irrigation Pump 1       | PWM1          | GPIO 13  | 33  | 34  | Ground   |                | None                    |
-| Fan 1 Toggle            | PWM1 / PCM FS | GPIO 19  | 35  | 36  | GPIO 16  |                | Irrigation Pump 2       |
-| Relay 8 (unused)        |               | GPIO 26  | 37  | 38  | GPIO 20  | PCM DIN        | Fan 2 Toggle            |
-| Fan Tachometer Ground   |               | Ground   | 39  | 40  | GPIO 21  | PCM DOUT       | Relay 7 (unused)        |
+| Fan Toggle              | PWM1 / PCM FS | GPIO 19  | 35  | 36  | GPIO 16  |                | Irrigation Pump 2       |
+| Relay 8 (unused)        |               | GPIO 26  | 37  | 38  | GPIO 20  | PCM DIN        | TDS Sensor 1 Toggle     |
+| Fan Tachometer Ground   |               | Ground   | 39  | 40  | GPIO 21  | PCM DOUT       | TDS Sensor 2 Toggle     |
 
 - See https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#gpio-and-the-40-pin-header for more details
