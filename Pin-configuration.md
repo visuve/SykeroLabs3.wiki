@@ -16,8 +16,8 @@
 | None                    | I2C ID EEPROM | GPIO 0   | 27  | 28  | Reserved | I2C ID EEPROM  | None                    |
 | Water Level Sensor 1    |               | GPIO 5   | 29  | 30  | Ground   |                | None                    |
 | Water Level Sensor 2    |               | GPIO 6   | 31  | 32  | GPIO 12  | PWM0           | Fan 1 & 2 PWM Signal    |
-| Irrigation Pump 1       | PWM1          | GPIO 13  | 33  | 34  | Ground   |                | None                    |
-| Fan Relay               | PWM1 / PCM FS | GPIO 19  | 35  | 36  | GPIO 16  |                | Irrigation Pump 2       |
+| Irrigation Pump 1 Relay | PWM1          | GPIO 13  | 33  | 34  | Ground   |                | None                    |
+| Fan Relay               | PWM1 / PCM FS | GPIO 19  | 35  | 36  | GPIO 16  |                | Irrigation Pump 2 Relay |
 | Relay 8 (unused)        |               | GPIO 26  | 37  | 38  | GPIO 20  | PCM DIN        | TDS Sensor 1 Relay      |
 | Fan Tachometer Ground   |               | Ground   | 39  | 40  | GPIO 21  | PCM DOUT       | TDS Sensor 2 Relay      |
 
