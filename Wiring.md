@@ -16,14 +16,14 @@
 
 ## Connections (per pool)
 
-| Input      | Output          |
-|------------|-----------------|
-| ADC +3.3v  | EC probe +3.3v  |
-| ADC GND    | EC probe ground |
-| ADC AIN X  | EC probe signal |
-| Unused     | Unused          |
-| Unused     | Unused          |
-| Unused     | Unused          |
+| Input              | Output          |
+|--------------------|-----------------|
+| RPi ADC Hat +3.3v  | EC probe +3.3v  |
+| RPi ADC GND        | EC probe ground |
+| RPi ADC AIN X      | EC probe signal |
+| Unused             | Unused          |
+| Unused             | Unused          |
+| Unused             | Unused          |
 
 | Input                           | Output              |
 |---------------------------------|---------------------|
