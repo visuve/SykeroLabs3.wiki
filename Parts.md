@@ -17,3 +17,5 @@
 - A heap of wires of different sizes
 
 See [technical illustrations](./Technical-illustrations/) and [pin configuration](./Pin-configuration/) for more details how things are wired up
+
+### TODO: add images of the connections
