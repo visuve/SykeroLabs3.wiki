@@ -14,4 +14,15 @@
 3.3v Ground = White
 3.3v Signals = Green
 
+## Connections (per pool)
+
+| Input  | Output          |
+|--------|-----------------|
+| +3.3v  | EC probe +3.3v  |
+| GND    | EC probe ground |
+| To XXX | EC probe signal |
+|        |                 |
+|        |                 |
+
+
 ### TODO: add images of the devices & connections
