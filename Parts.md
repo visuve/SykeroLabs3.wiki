@@ -9,8 +9,9 @@
 - 2x [Noctua NF-A20 PWM](https://noctua.at/en/nf-a20-pwm) fans
 	- 2x 10k ohm resistors (for RPM inputs)
 - 2x [Nutriculture NFT GT 424](https://www.globalairsupplies.co.uk/product/gt-systems/)
-- Polaroid LS1024EU Solar Panel Controller
-	- This is basically some rebranded Chinese crap which I got cheap. The exact same plastic cover can be found from several other brands.
+- Victron SmartSolar MPPT 75/15 Solar Panel Controller
+- ~~Polaroid LS1024EU Solar Panel Controller~~
+	- ~~This is basically some rebranded Chinese crap which I got cheap. The exact same plastic cover can be found from several other brands.~~
 - SolarXon ~50W solar panel
 - An old car battery
 - A heap of wires of different sizes
