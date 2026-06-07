@@ -16,23 +16,23 @@
 
 ## Connections (per pool)
 
-| Input  | Output          |
-|--------|-----------------|
-| +3.3v  | EC probe +3.3v  |
-| GND    | EC probe ground |
-| To XXX | EC probe signal |
-| Unused | Unused          |
-| Unused | Unused          |
-| Unused | Unused          |
+| Input      | Output          |
+|------------|-----------------|
+| ADC +3.3v  | EC probe +3.3v  |
+| ADC GND    | EC probe ground |
+| ADC AIN X  | EC probe signal |
+| Unused     | Unused          |
+| Unused     | Unused          |
+| Unused     | Unused          |
 
-| Input  | Output          |
-|--------|-----------------|
-| +3.3v  | Float sensor +  |
-| GND    | Float sensor GND    |
-| +12v   | Solenoid valve +12v |
-| GND    | Solenoid valve GND  |
-| +12v   | Pump +12v           |
-| GND    | Pump GND            |
+| Input                           | Output              |
+|---------------------------------|---------------------|
+| RPi Relay Board +5v             | Float sensor +5v    |
+| RPi Relay Board Channel X Input | Float sensor GND    |
+| RPi Relay Board Channel X A     | Solenoid valve +12v |
+| GND                             | Solenoid valve GND  |
+| RPi Relay Board Channel Y A     | Pump +12v           |
+| GND                             | Pump GND            |
 
 
 ### TODO: add images of the devices & connections
