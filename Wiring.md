@@ -35,4 +35,4 @@
 | GND                             | Pump GND            |
 
 
-### TODO: add images of the devices & connections
+### TODO: add images of the connections
