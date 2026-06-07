@@ -21,8 +21,18 @@
 | +3.3v  | EC probe +3.3v  |
 | GND    | EC probe ground |
 | To XXX | EC probe signal |
-|        |                 |
-|        |                 |
+| Unused | Unused          |
+| Unused | Unused          |
+| Unused | Unused          |
+
+| Input  | Output          |
+|--------|-----------------|
+| +3.3v  | Float sensor +  |
+| GND    | Float sensor GND    |
+| +12v   | Solenoid valve +12v |
+| GND    | Solenoid valve GND  |
+| +12v   | Pump +12v           |
+| GND    | Pump GND            |
 
 
 ### TODO: add images of the devices & connections
