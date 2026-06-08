@@ -30,9 +30,9 @@
 | RPi Relay Board +5v             | Float sensor +5v    |
 | RPi Relay Board Channel X Input | Float sensor GND    |
 | RPi Relay Board Channel X A     | Solenoid valve +12v |
-| GND                             | Solenoid valve GND  |
+| Solar Panel Controller Load GND | Solenoid valve GND  |
 | RPi Relay Board Channel Y A     | Pump +12v           |
-| GND                             | Pump GND            |
+| Solar Panel Controller Load GND | Pump GND            |
 
 
 ### TODO: add images of the connections
