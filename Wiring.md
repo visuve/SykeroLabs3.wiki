@@ -18,9 +18,9 @@
 
 | Input              | Output          |
 |--------------------|-----------------|
+| RPi ADC AIN X      | EC probe signal |
 | RPi ADC Hat +3.3v  | EC probe +3.3v  |
 | RPi ADC GND        | EC probe ground |
-| RPi ADC AIN X      | EC probe signal |
 | Unused             | Unused          |
 | Unused             | Unused          |
 | Unused             | Unused          |
