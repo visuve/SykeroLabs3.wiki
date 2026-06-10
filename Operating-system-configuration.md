@@ -16,7 +16,7 @@ KERNEL=="gpiochip*", SUBSYSTEM=="gpio", ACTION=="add", OWNER="root", GROUP="gpio
 KERNEL=="pwmchip*",  SUBSYSTEM=="pwm",  ACTION=="add", OWNER="root", GROUP="gpio", MODE="0660"
 ```
 - To allow SykeroLabs to read serial you need to edit ``/boot/firmware/cmdline.txt``
-  - Remove the ``console=serial0,115200`` key-value pair. It instructs the kernel to spawn an active login shell (an agetty process) on the hardware UART basically locking the /dev/serial0 file.
+  - Remove the ``console=serial0,115200`` key-value pair. It instructs the kernel to spawn an active login shell (an agetty process) on the hardware UART basically locking the /dev/serial0 file. After a reboot /dev/serial0 should belong to dialout group.
 
 ## Power optimization
 
