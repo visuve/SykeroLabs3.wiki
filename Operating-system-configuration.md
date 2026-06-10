@@ -10,11 +10,13 @@
 
 ## Access
 
-- To allow SykeroLabs to control PWM, create/edit ``/etc/udev/rules.d/99-sykerolabs.rules`` and add:
+- To allow SykeroLabs to control PWM and GPIO, create/edit ``/etc/udev/rules.d/99-sykerolabs.rules`` and add:
 ```text
 KERNEL=="gpiochip*", SUBSYSTEM=="gpio", ACTION=="add", OWNER="root", GROUP="gpio", MODE="0660" 
 KERNEL=="pwmchip*",  SUBSYSTEM=="pwm",  ACTION=="add", OWNER="root", GROUP="gpio", MODE="0660"
 ```
+- To allow SykeroLabs to read serial you need to edit ``/boot/firmware/cmdline.txt``
+  - Remove ``console=serial0,115200`` key-value pair. It instructs the kernel to spawn an active login shell (an agetty process) on the hardware UART basically locking the /dev/serial0 file.
 
 ## Power optimization
 
