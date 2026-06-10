@@ -10,12 +10,10 @@
 
 ## Access
 
-- To allow SykeroLabs to control PWM, create/edit ``/etc/udev/rules.d/99-com.rules`` and add:
+- To allow SykeroLabs to control PWM, create/edit ``/etc/udev/rules.d/99-sykerolabs.rules`` and add:
 ```text
-SUBSYSTEM=="pwm*", PROGRAM="/bin/sh -c '\
-        chown -R root:gpio /sys/class/pwm && chmod -R 770 /sys/class/pwm;\
-        chown -R root:gpio /sys/devices/platform/soc/*.pwm/pwm/pwmchip* && chmod -R 770 /sys/devices/platform/soc/*.pwm/pwm/pwmchip*\
-'"
+KERNEL=="gpiochip*", SUBSYSTEM=="gpio", ACTION=="add", OWNER="root", GROUP="gpio", MODE="0660" 
+KERNEL=="pwmchip*",  SUBSYSTEM=="pwm",  ACTION=="add", OWNER="root", GROUP="gpio", MODE="0660"
 ```
 
 ## Power optimization
